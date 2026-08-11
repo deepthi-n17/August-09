@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(mkdir:*)",
+      "powershell",
+      "Shell(python -c \"import ast; ast.parse(open('app.py').read()); print('app.py OK')\")",
+      "Shell(python -c import ast; ast.parse(open('pages/settings.py').read()); print('settings.py OK'))",
+      "Shell(python -c import ast; ast.parse(open('config_store.py').read()); print('config_store.py OK'))",
+      "Shell(python -c import ast; ast.parse(open('jira_client.py').read()); print('jira_client.py OK'))",
+      "Shell(python -c import ast; ast.parse(open('llm_client.py').read()); print('llm_client.py OK'))",
+      "Shell(python -c \"import ast; ast.parse(open('app.py', encoding='utf-8').read()); print('app.py OK')\")",
+      "Shell(python -c import ast; ast.parse(open('pages/settings.py', encoding='utf-8').read()); print('settings.py OK'))",
+      "Shell(python -c import ast; ast.parse(open('config_store.py', encoding='utf-8').read()); print('config_store.py OK'))",
+      "Shell(python -c import ast; ast.parse(open('jira_client.py', encoding='utf-8').read()); print('jira_client.py OK'))",
+      "Shell(python -c import ast; ast.parse(open('llm_client.py', encoding='utf-8').read()); print('llm_client.py OK'))",
+      "Shell(python -c \"import ast; ast.parse(open('config_store.py', encoding='utf-8').read()); print('config_store.py OK')\")",
+      "Shell(python -c \"import ast; ast.parse(open('jira_client.py', encoding='utf-8').read()); print('jira_client.py OK')\")",
+      "Shell(python -c \"import ast; ast.parse(open('llm_client.py', encoding='utf-8').read()); print('llm_client.py OK')\")",
+      "Shell(python -c \"import requests; import dotenv; print('requests OK'); print('dotenv OK')\")",
+      "Shell(pip:*)",
+      "Shell(python -c \"import requests, dotenv, groq, streamlit; print('All OK')\")",
+      "Shell(pip install streamlit --no-deps 2>$null; pip install streamlit 2>$null; echo \"DONE\")",
+      "Shell(curl -s http://localhost:11434/api/tags)",
+      "Shell(git:*)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
