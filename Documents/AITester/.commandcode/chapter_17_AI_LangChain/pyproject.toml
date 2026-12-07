@@ -1,0 +1,9 @@
+[project]
+name = "chapter-17-langchain"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.7",
+    "python-dotenv>=1.2.4",
+]
