@@ -17,9 +17,9 @@ load_dotenv(HERE.parent / "chapter_16_AI_Agent_Crew_AI" / ".env")
 
 
 class GroqJudge(DeepEvalBaseLLM):
-    def __init__(self):
-        self.model_name = os.getenv("GROQ_MODEL", "")
-        self._kwargs = dict(api_key=os.getenv("GROQ_API_KEY"), base_url=os.getenv("GROQ_BASE_URL"))
+    def __init__(self, model=None):
+        self.model_name = model or os.getenv("GROQ_MODEL", "")
+        self._kwargs = dict(api_key=os.getenv("GROQ_API_KEY"), base_url=os.getenv("GROQ_BASE_URL"), max_retries=8)
 
     def load_model(self):
         return OpenAI(**self._kwargs)
